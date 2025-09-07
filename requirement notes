@@ -1,0 +1,53 @@
+Student Management System (Angular Assignment )
+
+Features:
+
+1. Student List Page
+• Show all students with details (Name, Age, Class, Email, Phone).
+• Option to View, Edit, and Delete.
+
+2. Add Student Page
+• Use Reactive Forms.
+• Fields: Name, Age, Class, Email, Phone.
+• Validation (required, email format, min/max age).
+
+3. Edit Student Page
+• Pre-fill form with existing student data.
+• Update student details.
+
+4. Student Details Page
+• Display full student info.
+• Optional: Add profile picture upload.
+
+5. Delete Student
+• Confirmation popup before deletion.
+
+6. Search & Filter Students
+• Search by name or filter by class.
+
+7. Routing
+• /students → List page
+• /students/add → Add page
+• /students/:id/edit → Edit page
+• /students/:id → Details page
+
+8. Backend API (Dummy)
+• Use JSONPlaceholder or create a mock server with json-server.
+• Endpoints:
+• GET /students → Get all students
+• POST /students → Add new student
+• PUT /students/:id → Update student
+• DELETE /students/:id → Delete student
+
+
+
+Other requirement:
+1. Lazy loading
+2. Parent to child component
+3. child to parent component
+
+
+{ path: 'students', component: StudentListComponent }, 
+{ path:'students/add', component:AddStudentComponent }, 
+{ path:'students/:id/edit', component:EditStudentComponent }, 
+{ path:'students/:id', component:StudentDetailsComponent },

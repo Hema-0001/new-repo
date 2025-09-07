@@ -1,0 +1,3 @@
+[submodule "student"]
+	path = student
+	url = https://github.com/Hema-0001/Angular-student-crud
